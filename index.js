@@ -6,7 +6,7 @@ require('./src/Relaciones/Relaciones');
 const App = require('./src/app');
 const PORT = process.env.PORT || 3000;
 
-App.listen(PORT, () => {
+App.listen(PORT, '0.0.0.0', () => {
   console.log(`Servidor corriendo en http://localhost:${PORT}`);
 });
 
