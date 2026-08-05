@@ -17,7 +17,7 @@ module.exports = function(sequelize, DataTypes) {
       unique: "Uq_CaProducto_NombreProducto"
     },
     NombreProducto: {
-      type: DataTypes.STRING(64),
+      type: DataTypes.STRING(128),
       allowNull: true,
       unique: "Uq_CaProducto_NombreProducto"
     },
